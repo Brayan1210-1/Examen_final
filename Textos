@@ -1,0 +1,39 @@
+Páginas telemedicina
+
+https://www.docline.com/
+https://dricloud.com/?srsltid=AfmBOopwzmHLEdAPn0vB5BMfZ8pHkXWwHvWERacaByFAxDxxF8IJg2AJ
+https://www.softwaremedilink.com/
+
+Documentación:
+Las páginas tienen la opción de agregar especialistas según sus necesidades, poseen calendarios con las citas y se puede hacer videollamadas con los pacientes.
+Los pacientes pueden ver su avance de su tratamiento, agenda con citas con especialista, recordatarios y consultas
+
+Análisis competidores:
+--------------------------------------------------------------------------------------
+|Página                       | Fortaleza                 | Debilidad                |
+--------------------------------------------------------------------------------------
+|                             | Buen contraste            |   No posee WCAG          |
+|Docline                      |Barra de navegación       |Carece de manual de usuario|  
+|                             |Buenas opciones de contacto|Pocas opciones de idioma  |
+--------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
+|                             |Variedad de idiomas        |No posee WCAG             |
+|Dricloud                    |Barra de navegación completa|Carencia de íconos        |  
+|                             |Tiene videos explicativos  |Dificil acceso            |
+-----------------------------------------------------------------------------------------
+|                             |íconos descriptivos        |Botón de ayuda poco visible|
+|Medilink                     |Muchas opciones disponibles|Poca explicación de uso   |  
+|                             |Buena interfaz             |No posee WCAG             |
+--------------------------------------------------------------------------------------
+
+Las páginas no tienen cambio de color y  carecen de zoom, podrían ser difícil de ver el contenido para las personas con dificultades de visión.
+En algunos apartados de la web no suede navegar con el teclado dificultando a usuarios con movilidad reducida, a parte, tampoco posee talkback.
+Los adultos mayores pueden tener dificulades por las letras pequeñas y las opciones casi no tienen íconos descriptivos.
+Es difícil encontrar el contacto dentro de la web, está muy escondido.
+No hay un manual para paso a paso accesible de como usar las funciones que tiene la web
+
+
+Como usuario quiero agregar un tono para el recordatorio de las citas para recordar con más facilidad -----Funcional
+Como administrador quiero ver los datos de los pacientes para agregar más especialistas ----- Funcional
+Como profesional quiero mandar mensajes automatizados a los pacientes para que no olviden sus medicamentos ----- Funcional
+Como paciente quiero cambiar los temas de las páginas para ver el contenido más fácil -- no funcional
